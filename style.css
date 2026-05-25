@@ -1,0 +1,61 @@
+body.dark-theme {
+    background-color: #121214;
+    color: #E1E1E6;
+}
+
+body.dark-theme table {
+    background-color: #1A1A1E;
+    border-collapse: collapse;
+}
+
+body.dark-theme th {
+    background-color: #29292E;
+    color: #FFFFFF;
+    border-color: #323238;
+}
+
+body.dark-theme td {
+    border-color: #323238;
+    color: #C4C4CC;
+}
+
+#themeBtn {
+    margin-top: 20px;
+    padding: 10px 24px;
+    cursor: pointer;
+    background-color: #261157;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#themeBtn:hover {
+    background-color: white;
+    color:#261157;
+}
+
+#themeBtn:active {
+    transform: scale(0.98);
+}
+
+header {
+    background-color: #1A1A1E;
+    color: #FFFFFF; 
+    text-align: center;
+    padding: 30px; 
+    margin-top: 50px;
+    border-bottom: 2px solid #8257E5;
+}
+
+
+
+#button_cadastro {
+    background-color: #261157; /* Cor verde para cadastro */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
